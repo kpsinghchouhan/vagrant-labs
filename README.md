@@ -26,6 +26,8 @@ Currently available environments.
 | rockylinux10-sandbox | bento/rockylinux-10 | 192.168.44.24 |
 | docker-sandbox | bento/ubuntu-24.04 | 192.168.44.25 |
 
+To configure devbox, use [setup_dev_environment](https://github.com/kpsinghchouhan/setup_dev_environment) repository.
+
 ### Multi-VM Environments
 
 For multi-VM environments, first change directory to the respective environment's folder. Then, `vagrant up` will create all the VMs listed in the table. You can also bring up a specific VM by running `vagrant up <hostname>`.
